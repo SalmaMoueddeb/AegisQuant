@@ -1,0 +1,5 @@
+﻿.env
+outputs/
+test_targets/
+__pycache__/
+.vscode/

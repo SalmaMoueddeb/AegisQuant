@@ -1,0 +1,11 @@
+fastapi
+bandit
+semgrep
+openai
+google_genai
+deepseek
+google-adk==1.9.0
+a2a-sdk==0.3.0
+uvicorn
+httpx
+nest-asyncio

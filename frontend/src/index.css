@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui;
+  --color-aegis-bg: #0A0B1A;
+  --color-aegis-surface: #0F1528;
+  --color-aegis-border: #1E2A45;
+  --color-aegis-cyan: #00D4FF;
+  --color-aegis-purple: #7B3FE4;
+  --color-aegis-text: #F1F5F9;
+  --color-aegis-muted: #64748B;
+  --color-sev-critical: #EF4444;
+  --color-sev-high: #F97316;
+  --color-sev-medium: #FACC15;
+  --color-sev-low: #34D399;
+}
+
+body {
+  margin: 0;
+  background-color: #0A0B1A;
+  color: #F1F5F9;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui;
+}
+
+* {
+  transition: all 200ms ease;
+}
+
+.glass-card {
+  background: rgb(15 21 40 / 40%);
+  border: 1px solid #1E2A45;
+  backdrop-filter: blur(12px);
+}
+
+.grad-border {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(#0F1528, #0F1528) padding-box,
+    linear-gradient(135deg, #7B3FE4, #00D4FF) border-box;
+}
+
+.owl-glow {
+  filter: drop-shadow(0 0 8px rgb(0 212 255 / 65%));
+}
